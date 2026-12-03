@@ -36,7 +36,7 @@ Browser-based learning interface for Anthropic's GPU performance engineering cha
 <!-- forecasts:start -->
 ## Forecasts
 
-Model forecasts for elections, sports and markets ([browse all 47 pages](/predictions/)). Each page shows the date it was made.
+Model forecasts for elections, sports and markets ([browse all 47 pages](/predictions/) · [scored track record](/predictions/results.html) · [Atom feed](/predictions/feed.xml)). Each page shows the date it was made.
 
 ### All forecasts
 
