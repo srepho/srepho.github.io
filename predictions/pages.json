@@ -174,7 +174,7 @@
   "blurb": "The WBBL or BBL match in play: win probability after every delivery from the in-play state model, starting from our pre-match forecast, with the projected first-innings total and an over-by-over table.",
   "section": "Cricket",
   "date": "2026-12-04",
-  "published": "2026-12-03 13:49 UTC",
+  "published": "2026-12-03 14:00 UTC",
   "listed": true
  },
  {
@@ -319,7 +319,7 @@
   "key": "netball",
   "slug": "netball.html",
   "title": "Netball: team ratings and the Super Shot",
-  "blurb": "Super Netball and ANZ Premiership team ratings from a Kalman filter on match margins, scored walk-forward against Elo; whether the two-point Super Shot is worth taking; season leaders. Rebuild with `predmarkets netball-page`.",
+  "blurb": "Super Netball and ANZ Premiership team ratings from a Kalman filter on match margins, scored walk-forward against Elo; whether the two-point Super Shot is worth taking; season leaders.",
   "section": "Netball",
   "date": "2026-11-01",
   "published": "2026-10-31 13:04 UTC"

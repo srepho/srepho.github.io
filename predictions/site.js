@@ -3,7 +3,7 @@
   "use strict";
   if (window.__siteChrome) return;
   window.__siteChrome = true;
-  var SECTIONS = [["Elections","elections"],["Cricket","cricket"],["Basketball","basketball"],["Economy","economy"],["Racing","racing"],["Research","research"]], ROWS = 20;
+  var SECTIONS = [["Elections","elections"],["Economy","economy"],["Cricket","cricket"],["Basketball","basketball"],["Netball","netball"],["Racing","racing"],["Lotto","lotto"],["Research","research"]], ROWS = 20;
   var me = document.currentScript || document.querySelector("script[data-site-chrome]");
   var current = me && me.getAttribute("data-section");
   var path = location.pathname.split("/").pop();
@@ -128,8 +128,15 @@
     var home = document.createElement("a");
     home.className = "sc-home";
     home.href = isIndex ? "https://srepho.github.io/" : "index.html";
-    home.textContent = isIndex ? "← srepho.github.io" : "← All forecasts";
+    home.textContent = isIndex ? "← Stephen Oates" : "← All forecasts";
     inner.appendChild(home);
+    if (!isIndex) {
+      var rootHome = document.createElement("a");
+      rootHome.href = "https://srepho.github.io/";
+      rootHome.textContent = "Home";
+      rootHome.style.color = "var(--sc-muted)";
+      inner.appendChild(rootHome);
+    }
     var links = document.createElement("div");
     links.className = "sc-links";
     SECTIONS.forEach(function (s) {

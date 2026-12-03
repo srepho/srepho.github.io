@@ -11,24 +11,40 @@
   html{background:var(--page);scroll-padding-top:16px}
   body{margin:0;padding:0 16px 64px;background:var(--page);color:var(--ink);font:15px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif}
   .wrap{max-width:1120px;margin:0 auto}
-  header{padding:36px 0 8px}
+  header{padding:32px 0 8px}
   h1{font-size:32px;margin:0 0 6px;letter-spacing:-.02em}
-  .sub{color:var(--ink2);max-width:62ch;margin:0}
-  .jump{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0 6px}
+  .sub{color:var(--ink2);max-width:64ch;margin:0}
+  .controls{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:18px 0 12px}
+  .search{flex:1 1 240px;max-width:360px;padding:7px 12px;border:1px solid var(--border);border-radius:8px;background:var(--surface);color:var(--ink);font:inherit}
+  .search:focus{outline:2px solid var(--accent);outline-offset:1px}
+  .filters{display:flex;flex-wrap:wrap;gap:6px}
+  .fbtn{cursor:pointer;padding:5px 11px;border:1px solid var(--border);border-radius:999px;background:var(--surface);color:var(--ink2);font:13px/1.3 inherit}
+  .fbtn[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:#fff;font-weight:600}
+  .jump{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 6px}
   .jump a{color:var(--ink);text-decoration:none;background:var(--chip);border:1px solid var(--border);border-radius:999px;padding:5px 12px;font-size:14px}
   .jump a:hover{border-color:var(--ink3)}
   .jump span{color:var(--ink3);font-size:12px;margin-left:2px}
-  section{margin-top:30px}
+  section{margin-top:28px}
+  .featured{margin-top:18px}
+  .fgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:10px}
+  .fcard{display:flex;flex-direction:column;gap:4px;background:var(--surface);border:1px solid var(--border);border-left:3px solid var(--accent);border-radius:8px;padding:12px 14px;color:inherit;text-decoration:none;transition:border-color .15s,transform .15s}
+  .fcard:hover{border-color:var(--accent);transform:translateY(-1px)}
+  .fsec{font-size:11px;text-transform:uppercase;letter-spacing:.08em;color:var(--ink3)}
+  .fcard strong{font-size:15px;line-height:1.3}
+  .fdate{font-size:12px;color:var(--ink3);margin-top:auto}
   h2{font-size:13px;text-transform:uppercase;letter-spacing:.1em;color:var(--ink3);margin:0 0 12px;padding-bottom:8px;border-bottom:1px solid var(--border)}
   .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:14px}
   .card{display:flex;flex-direction:column;background:var(--surface);border:1px solid var(--border);border-radius:10px;
     padding:16px 18px;color:inherit;text-decoration:none;transition:border-color .15s,transform .15s}
   .card:hover{border-color:var(--ink3);transform:translateY(-1px)}
-  .card:focus-visible,.jump a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+  .card:focus-visible,.jump a:focus-visible,.fbtn:focus-visible,.fcard:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+  .card[hidden],.sec[hidden]{display:none}
   .card h3{font-size:16.5px;line-height:1.3;margin:0 0 6px;letter-spacing:-.005em}
   .card p{margin:0 0 12px;color:var(--ink2);font-size:14px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
   .date{margin-top:auto;font-size:12.5px;color:var(--ink3)}
   .new{color:var(--accent);font-weight:650}
+  .badge.arch{display:inline-block;padding:1px 6px;border-radius:4px;background:var(--chip);color:var(--ink2);font-size:11px;font-weight:600}
+  .empty{color:var(--ink2);margin:24px 0}
   footer{color:var(--ink3);font-size:12px;margin-top:36px}
 </style>
 <script src="site.js" defer data-site-chrome></script>
@@ -38,289 +54,355 @@
   <header>
   <h1>Forecasts</h1>
   <p class="sub">Model forecasts built from public data, for elections, sport and markets. Each page states the date its forecast was made.</p>
-  <nav class="jump" aria-label="Sections"><a href="#all-forecasts">All forecasts <span>2</span></a><a href="#elections">Elections <span>14</span></a><a href="#economy">Economy <span>3</span></a><a href="#cricket">Cricket <span>4</span></a><a href="#basketball">Basketball <span>10</span></a><a href="#netball">Netball <span>1</span></a><a href="#racing">Racing <span>1</span></a><a href="#research">Research <span>11</span></a><a href="#lotto">Lotto <span>1</span></a></nav>
+  <div class="controls">
+    <input id="q" class="search" type="search" placeholder="Filter 47 pages (e.g. NBA, cricket, RBA, NSW)…" aria-label="Filter forecast pages">
+    <div class="filters" role="group" aria-label="Filter by status">
+      <button type="button" class="fbtn" data-filter="all" aria-pressed="true">All</button>
+      <button type="button" class="fbtn" data-filter="recent" aria-pressed="false">Updated this week</button>
+      <button type="button" class="fbtn" data-filter="live" aria-pressed="false">Live</button>
+      <button type="button" class="fbtn" data-filter="research" aria-pressed="false">Research</button>
+      <button type="button" class="fbtn" data-filter="archived" aria-pressed="false">Archived</button>
+    </div>
+  </div>
+  <nav class="jump" aria-label="Sections"><a href="#all-forecasts">All forecasts <span>2</span></a><a href="#elections">Elections <span>14</span></a><a href="#economy">Economy <span>3</span></a><a href="#cricket">Cricket <span>4</span></a><a href="#basketball">Basketball <span>10</span></a><a href="#netball">Netball <span>1</span></a><a href="#racing">Racing <span>1</span></a><a href="#lotto">Lotto <span>1</span></a><a href="#research">Research <span>11</span></a></nav>
   </header>
-  <section id="all-forecasts">
+  <section class="featured" aria-label="Start here">
+  <h2>Start here</h2>
+  <div class="fgrid">
+    <a class="fcard" href="upcoming.html">
+      <span class="fsec">All forecasts</span>
+      <strong>Upcoming predictions</strong>
+      <span class="fdate">Thursday 3 December 2026</span>
+    </a>
+    <a class="fcard" href="results.html">
+      <span class="fsec">All forecasts</span>
+      <strong>Results: model against the market</strong>
+      <span class="fdate"><b class="new">Updated today</b> · Friday 4 December 2026</span>
+    </a>
+    <a class="fcard" href="nba-2026-27.html">
+      <span class="fsec">Basketball</span>
+      <strong>NBA 2026–27: live season forecast — NBA Board</strong>
+      <span class="fdate">Thursday 3 December 2026</span>
+    </a>
+    <a class="fcard" href="australia-economy.html">
+      <span class="fsec">Economy</span>
+      <strong>Australia: economic indicators</strong>
+      <span class="fdate">Thursday 3 December 2026</span>
+    </a>
+  </div>
+  </section>
+  <section class="sec" id="all-forecasts">
   <h2>All forecasts</h2>
   <div class="grid">
-    <a class="card" href="results.html">
+    <a class="card" href="results.html" data-status="live" data-recent="1" data-q="results: model against the market aggregate net units, roi and open hypothetical positions across sports and elections, with matched midpoint / ask-plus-fee comparisons and the individual breakdowns. all forecasts">
       <h3>Results: model against the market</h3>
       <p>Aggregate net units, ROI and open hypothetical positions across sports and elections, with matched midpoint / ask-plus-fee comparisons and the individual breakdowns.</p>
       <div class="date"><b class="new">Updated today</b> · Friday 4 December 2026</div>
     </a>
-    <a class="card" href="upcoming.html">
+    <a class="card" href="upcoming.html" data-status="live" data-recent="1" data-q="upcoming predictions every upcoming forecast on one page: nba, nfl, rugby league and cricket games beside the kalshi and polymarket prices, the victorian election and the nba season, with recent results. all forecasts">
       <h3>Upcoming predictions</h3>
       <p>Every upcoming forecast on one page: NBA, NFL, rugby league and cricket games beside the Kalshi and Polymarket prices, the Victorian election and the NBA season, with recent results.</p>
       <div class="date">Thursday 3 December 2026</div>
     </a>
   </div>
   </section>
-  <section id="elections">
+  <section class="sec" id="elections">
   <h2>Elections</h2>
   <div class="grid">
-    <a class="card" href="australia-next.html">
+    <a class="card" href="australia-next.html" data-status="live" data-recent="1" data-q="australia: next federal election forecast two-party-preferred poll average simulated to a placeholder may 2028 date and applied division by division to the 2025 aec results (state effects, seat noise, crossbench holds): labor and coalition majority odds, hung parliament, seat map, against kalshi; 2025 backtest. elections">
       <h3>Australia: next federal election forecast</h3>
       <p>Two-party-preferred poll average simulated to a placeholder May 2028 date and applied division by division to the 2025 AEC results (state effects, seat noise, crossbench holds): Labor and Coalition majority odds, hung parliament, seat map, against Kalshi; 2025 backtest.</p>
       <div class="date">Monday 30 November 2026</div>
     </a>
-    <a class="card" href="france-2027.html">
+    <a class="card" href="france-2027.html" data-status="live" data-recent="1" data-q="france 2027: presidential forecast first-round polls for the most-polled candidate set, simulated with a backtested error model; the two largest draws go to a runoff priced from published head-to-head polls or a stated transfer table. runoff pairs, winner odds, a département map under proportional swing from 2022, against kalshi and polymarket; 2022 backtest. elections">
       <h3>France 2027: presidential forecast</h3>
       <p>First-round polls for the most-polled candidate set, simulated with a backtested error model; the two largest draws go to a runoff priced from published head-to-head polls or a stated transfer table. Runoff pairs, winner odds, a département map under proportional swing from 2022, against Kalshi and Polymarket; 2022 backtest.</p>
       <div class="date">Monday 30 November 2026</div>
     </a>
-    <a class="card" href="germany-next.html">
+    <a class="card" href="germany-next.html" data-status="live" data-recent="1" data-q="germany: next bundestag forecast national polls simulated with a backtested error model and allocated by sainte-laguë with the 5% threshold: largest party, coalition arithmetic, threshold risk, a state map by proportional swing, against kalshi; 2025 backtest. elections">
       <h3>Germany: next Bundestag forecast</h3>
       <p>National polls simulated with a backtested error model and allocated by Sainte-Laguë with the 5% threshold: largest party, coalition arithmetic, threshold risk, a state map by proportional swing, against Kalshi; 2025 backtest.</p>
       <div class="date">Monday 30 November 2026</div>
     </a>
-    <a class="card" href="nsw-2027.html">
+    <a class="card" href="nsw-2027.html" data-status="live" data-recent="1" data-q="new south wales 2027: seat forecast legislative assembly, 13 march 2027: the 2023 result swung by the poll average with one nation placed from federal booths, optional-preferential exhaustion, a district map, seat distributions and kalshi&#x27;s labor-majority contract; backtested on 2023. elections">
       <h3>New South Wales 2027: seat forecast</h3>
       <p>Legislative Assembly, 13 March 2027: the 2023 result swung by the poll average with One Nation placed from federal booths, optional-preferential exhaustion, a district map, seat distributions and Kalshi&#x27;s Labor-majority contract; backtested on 2023.</p>
       <div class="date">Monday 30 November 2026</div>
     </a>
-    <a class="card" href="uk-next.html">
+    <a class="card" href="uk-next.html" data-status="live" data-recent="1" data-q="united kingdom: next general election forecast gb polls swung seat by seat from the 2024 result (proportional swing, first past the post in 632 constituencies, northern ireland held): largest party, reform and labour majority odds, a constituency map, against kalshi; due by august 2029. elections">
       <h3>United Kingdom: next general election forecast</h3>
       <p>GB polls swung seat by seat from the 2024 result (proportional swing, first past the post in 632 constituencies, Northern Ireland held): largest party, Reform and Labour majority odds, a constituency map, against Kalshi; due by August 2029.</p>
       <div class="date">Monday 30 November 2026</div>
     </a>
-    <a class="card" href="spain-2026.html">
+    <a class="card" href="spain-2026.html" data-status="live" data-recent="1" data-q="spain 2026: congress seat forecast national polls projected province by province (proportional swing from 2023) and allocated by d&#x27;hondt in the 52 constituencies: pp and vox majority odds, largest party, investiture arithmetic, against the markets; 2023 backtest. elections">
       <h3>Spain 2026: Congress seat forecast</h3>
       <p>National polls projected province by province (proportional swing from 2023) and allocated by D&#x27;Hondt in the 52 constituencies: PP and Vox majority odds, largest party, investiture arithmetic, against the markets; 2023 backtest.</p>
       <div class="date">Sunday 29 November 2026</div>
     </a>
-    <a class="card" href="vic-election-2026.html">
+    <a class="card" href="vic-election-2026.html" data-status="live" data-recent="1" data-q="victorian election 2026: seat-by-seat forecast all 88 legislative assembly seats for 28 november 2026: maps, win probabilities, seat counts, the kalshi markets and how the model did in 2018 and 2022. elections">
       <h3>Victorian election 2026: seat-by-seat forecast</h3>
       <p>All 88 Legislative Assembly seats for 28 November 2026: maps, win probabilities, seat counts, the Kalshi markets and how the model did in 2018 and 2022.</p>
       <div class="date">Saturday 28 November 2026</div>
     </a>
-    <a class="card" href="us-midterms-2026.html">
+    <a class="card" href="us-midterms-2026.html" data-status="live" data-recent="0" data-q="us midterms 2026: senate, house and markets one dashboard for senate and house research, the recorded senate polling study and prediction-market prices, with independent source dates and coverage labels. elections">
       <h3>US midterms 2026: Senate, House and markets</h3>
       <p>One dashboard for Senate and House research, the recorded Senate polling study and prediction-market prices, with independent source dates and coverage labels.</p>
       <div class="date">Friday 13 November 2026</div>
     </a>
-    <a class="card" href="us-midterms-performance-20261114.html">
+    <a class="card" href="us-midterms-performance-20261114.html" data-status="archived" data-recent="0" data-q="us midterm forecasts: performance with nearly every race called update to the 5 november report: every modelled senate race and all but nine modelled house districts called. 14 november 2026. elections">
       <h3>US midterm forecasts: performance with nearly every race called</h3>
       <p>Update to the 5 November report: every modelled Senate race and all but nine modelled House districts called. 14 November 2026.</p>
-      <div class="date">Friday 13 November 2026</div>
+      <div class="date"><span class="badge arch">Archived</span> · Friday 13 November 2026</div>
     </a>
-    <a class="card" href="new-zealand-2026.html">
+    <a class="card" href="new-zealand-2026.html" data-status="live" data-recent="0" data-q="new zealand 2026: party votes and coalition arithmetic 7 november: national party-vote polls, mmp threshold risk and explicit electorate-overhang scenarios. coalition arithmetic is conditional; electorate outcomes and government formation are not forecast. elections">
       <h3>New Zealand 2026: party votes and coalition arithmetic</h3>
       <p>7 November: national party-vote polls, MMP threshold risk and explicit electorate-overhang scenarios. Coalition arithmetic is conditional; electorate outcomes and government formation are not forecast.</p>
       <div class="date">Saturday 7 November 2026</div>
     </a>
-    <a class="card" href="us-midterms-performance-20261105.html">
+    <a class="card" href="us-midterms-performance-20261105.html" data-status="archived" data-recent="0" data-q="how our 2026 us midterm forecasts performed interim winner-call evaluation, matched market comparisons, all forecast misses and unresolved results. 5 november 2026. elections">
       <h3>How our 2026 US midterm forecasts performed</h3>
       <p>Interim winner-call evaluation, matched market comparisons, all forecast misses and unresolved results. 5 November 2026.</p>
-      <div class="date">Thursday 5 November 2026</div>
+      <div class="date"><span class="badge arch">Archived</span> · Thursday 5 November 2026</div>
     </a>
-    <a class="card" href="us-election-2028.html">
+    <a class="card" href="us-election-2028.html" data-status="live" data-recent="0" data-q="us election 2028: candidates and nomination markets declared candidates and potential presidential nominees, sourced status, and separate kalshi and polymarket nomination and general-election prices. elections">
       <h3>US election 2028: candidates and nomination markets</h3>
       <p>Declared candidates and potential presidential nominees, sourced status, and separate Kalshi and Polymarket nomination and general-election prices.</p>
       <div class="date">Wednesday 4 November 2026</div>
     </a>
-    <a class="card" href="israel-2026.html">
+    <a class="card" href="israel-2026.html" data-status="live" data-recent="0" data-q="israel 2026: results and forecast review reported party and bloc seats against the frozen pre-election forecast; verified market settlements and the contracts still awaiting resolution. elections">
       <h3>Israel 2026: results and forecast review</h3>
       <p>Reported party and bloc seats against the frozen pre-election forecast; verified market settlements and the contracts still awaiting resolution.</p>
       <div class="date">Friday 30 October 2026</div>
     </a>
-    <a class="card" href="israel-2026-forecast.html">
+    <a class="card" href="israel-2026-forecast.html" data-status="archived" data-recent="0" data-q="israel 2026: archived final pre-election forecast the final recorded forecast before polls opened, preserved separately from the result review. elections">
       <h3>Israel 2026: archived final pre-election forecast</h3>
       <p>The final recorded forecast before polls opened, preserved separately from the result review.</p>
-      <div class="date">Tuesday 27 October 2026</div>
+      <div class="date"><span class="badge arch">Archived</span> · Tuesday 27 October 2026</div>
     </a>
   </div>
   </section>
-  <section id="economy">
+  <section class="sec" id="economy">
   <h2>Economy</h2>
   <div class="grid">
-    <a class="card" href="australia-economy.html">
+    <a class="card" href="australia-economy.html" data-status="live" data-recent="1" data-q="australia: economic indicators inflation, wages, the labour market, gdp, household spending, housing, rba and bond rates, the dollar and the asx from abs releases, rba tables and market data, with kalshi&#x27;s price for the next rba decision. economy">
       <h3>Australia: economic indicators</h3>
       <p>Inflation, wages, the labour market, GDP, household spending, housing, RBA and bond rates, the dollar and the ASX from ABS releases, RBA tables and market data, with Kalshi&#x27;s price for the next RBA decision.</p>
       <div class="date">Thursday 3 December 2026</div>
     </a>
-    <a class="card" href="australia-insurance.html">
+    <a class="card" href="australia-insurance.html" data-status="live" data-recent="1" data-q="australia: the insurance industry the listed insurers (prices, fundamentals, price-sensitive announcements), apra&#x27;s quarterly general insurance statistics (profit, premiums, loss ratios by class and state, capital), the insurance council&#x27;s catastrophe declarations and historical losses, insurance and claims-cost items in the cpi, and the regulators&#x27; releases. economy">
       <h3>Australia: the insurance industry</h3>
       <p>The listed insurers (prices, fundamentals, price-sensitive announcements), APRA&#x27;s quarterly general insurance statistics (profit, premiums, loss ratios by class and state, capital), the Insurance Council&#x27;s catastrophe declarations and historical losses, insurance and claims-cost items in the CPI, and the regulators&#x27; releases.</p>
       <div class="date">Friday 27 November 2026</div>
     </a>
-    <a class="card" href="australia-insurance-report-2026-10.html">
+    <a class="card" href="australia-insurance-report-2026-10.html" data-status="live" data-recent="0" data-q="australia: the insurance industry — october 2026 report a written report on the insurance page&#x27;s indicators as at 12 october 2026: industry profit down 31%, catastrophe losses nearly doubled, premium inflation rising again, allianz australia&#x27;s recovery from a loss-making december quarter, complaints still rising. economy">
       <h3>Australia: the insurance industry — October 2026 report</h3>
       <p>A written report on the insurance page&#x27;s indicators as at 12 October 2026: industry profit down 31%, catastrophe losses nearly doubled, premium inflation rising again, Allianz Australia&#x27;s recovery from a loss-making December quarter, complaints still rising.</p>
       <div class="date">Monday 12 October 2026</div>
     </a>
   </div>
   </section>
-  <section id="cricket">
+  <section class="sec" id="cricket">
   <h2>Cricket</h2>
   <div class="grid">
-    <a class="card" href="live-t20.html">
+    <a class="card" href="live-t20.html" data-status="live" data-recent="1" data-q="live t20: who is winning, ball by ball the wbbl or bbl match in play: win probability after every delivery from the in-play state model, starting from our pre-match forecast, with the projected first-innings total and an over-by-over table. cricket">
       <h3>Live T20: who is winning, ball by ball</h3>
       <p>The WBBL or BBL match in play: win probability after every delivery from the in-play state model, starting from our pre-match forecast, with the projected first-innings total and an over-by-over table.</p>
       <div class="date"><b class="new">Updated today</b> · Friday 4 December 2026</div>
     </a>
-    <a class="card" href="live-test-par.html">
+    <a class="card" href="live-test-par.html" data-status="live" data-recent="1" data-q="live test: block by block against par the current men&#x27;s test scored every 30 overs against the sessions par and the bayesian par: cumulative runs against expectation per innings, each block&#x27;s runs and wickets, and the block table. cricket">
       <h3>Live Test: block by block against par</h3>
       <p>The current men&#x27;s Test scored every 30 overs against the sessions par and the Bayesian par: cumulative runs against expectation per innings, each block&#x27;s runs and wickets, and the block table.</p>
       <div class="date">Tuesday 1 December 2026</div>
     </a>
-    <a class="card" href="cricket.html">
+    <a class="card" href="cricket.html" data-status="live" data-recent="1" data-q="cricket rankings and predictions tests, t20is and odis on one page: team and player rankings, upcoming matches, matchup scenarios, player value and model validation, with men&#x27;s and women&#x27;s coverage. cricket">
       <h3>Cricket rankings and predictions</h3>
       <p>Tests, T20Is and ODIs on one page: team and player rankings, upcoming matches, matchup scenarios, player value and model validation, with men&#x27;s and women&#x27;s coverage.</p>
       <div class="date">Sunday 29 November 2026</div>
     </a>
-    <a class="card" href="shield-readiness.html">
+    <a class="card" href="shield-readiness.html" data-status="live" data-recent="0" data-q="shield to baggy green: selection evidence separate readiness and development screens for sheffield shield players, with role-specific test comparisons, uncertainty and match evidence. research prototype. cricket">
       <h3>Shield to Baggy Green: selection evidence</h3>
       <p>Separate readiness and development screens for Sheffield Shield players, with role-specific Test comparisons, uncertainty and match evidence. Research prototype.</p>
       <div class="date">Monday 2 November 2026</div>
     </a>
   </div>
   </section>
-  <section id="basketball">
+  <section class="sec" id="basketball">
   <h2>Basketball</h2>
   <div class="grid">
-    <a class="card" href="nba-2026-27.html">
+    <a class="card" href="nba-2026-27.html" data-status="live" data-recent="1" data-q="nba 2026–27: live season forecast — nba board live 2026–27 forecast updated nightly from results: standings, playoff and title odds, next games; the october 17 preseason forecast against kalshi; luck and research. basketball">
       <h3>NBA 2026–27: live season forecast — NBA Board</h3>
       <p>Live 2026–27 forecast updated nightly from results: standings, playoff and title odds, next games; the October 17 preseason forecast against Kalshi; luck and research.</p>
       <div class="date">Thursday 3 December 2026</div>
     </a>
-    <a class="card" href="nba-archive.html">
+    <a class="card" href="nba-archive.html" data-status="live" data-recent="1" data-q="nba forecast archive every earlier nba forecast as published: daily live forecasts, the october 17 board and interactive page, the october 7 original. basketball">
       <h3>NBA forecast archive</h3>
       <p>Every earlier NBA forecast as published: daily live forecasts, the October 17 Board and interactive page, the October 7 original.</p>
       <div class="date">Thursday 3 December 2026</div>
     </a>
-    <a class="card" href="nba-merit.html">
+    <a class="card" href="nba-merit.html" data-status="live" data-recent="1" data-q="our nba all-stars and award winners current-season-only merit ratings, our all-star and award selections, uncertainty and continuation projections; last season is used only as the most improved benchmark. basketball">
       <h3>Our NBA All-Stars and award winners</h3>
       <p>Current-season-only merit ratings, our All-Star and award selections, uncertainty and continuation projections; last season is used only as the Most Improved benchmark.</p>
       <div class="date">Thursday 3 December 2026</div>
     </a>
-    <a class="card" href="nba-performance.html">
+    <a class="card" href="nba-performance.html" data-status="live" data-recent="1" data-q="nba player performance versus preseason live player impact revisions, minutes, uncertainty and evidence above or below preseason expectation; searchable by player and team. basketball">
       <h3>NBA player performance versus preseason</h3>
       <p>Live player impact revisions, minutes, uncertainty and evidence above or below preseason expectation; searchable by player and team.</p>
       <div class="date">Thursday 3 December 2026</div>
     </a>
-    <a class="card" href="nba-players.html">
+    <a class="card" href="nba-players.html" data-status="live" data-recent="1" data-q="nba players: wins above replacement career wins above replacement, a leaderboard, career comparisons and player projections. basketball">
       <h3>NBA players: wins above replacement</h3>
       <p>Career wins above replacement, a leaderboard, career comparisons and player projections.</p>
       <div class="date">Thursday 3 December 2026</div>
     </a>
-    <a class="card" href="nba-salaries.html">
+    <a class="card" href="nba-salaries.html" data-status="live" data-recent="1" data-q="nba player value and salaries model fair salary from projected wins above replacement against listed 2026–27 salaries. basketball">
       <h3>NBA player value and salaries</h3>
       <p>Model fair salary from projected wins above replacement against listed 2026–27 salaries.</p>
       <div class="date">Thursday 3 December 2026</div>
     </a>
-    <a class="card" href="nba-2026-27-20261017.html">
+    <a class="card" href="nba-2026-27-20261017.html" data-status="archived" data-recent="0" data-q="nba 2026–27 — 17 october preseason forecast (archived) team and conference rankings, projected wins and market comparisons. basketball">
       <h3>NBA 2026–27 — 17 October preseason forecast (archived)</h3>
       <p>Team and conference rankings, projected wins and market comparisons.</p>
-      <div class="date">Saturday 17 October 2026</div>
+      <div class="date"><span class="badge arch">Archived</span> · Saturday 17 October 2026</div>
     </a>
-    <a class="card" href="nba-live-forecast-method.html">
+    <a class="card" href="nba-live-forecast-method.html" data-status="live" data-recent="0" data-q="how the live nba forecast works, and how it was tested the in-season update from game margins, the pre-registered backtest against preseason ratings and record pace, single-game comparison with closing lines, and the adjustments that did not help. basketball">
       <h3>How the live NBA forecast works, and how it was tested</h3>
       <p>The in-season update from game margins, the pre-registered backtest against preseason ratings and record pace, single-game comparison with closing lines, and the adjustments that did not help.</p>
       <div class="date">Saturday 17 October 2026</div>
     </a>
-    <a class="card" href="nba-methodology.html">
+    <a class="card" href="nba-methodology.html" data-status="live" data-recent="0" data-q="how our nba season projections work the october 17 model, experiment results, limitations and next tests, with what has changed since. basketball">
       <h3>How our NBA season projections work</h3>
       <p>The October 17 model, experiment results, limitations and next tests, with what has changed since.</p>
       <div class="date">Saturday 17 October 2026</div>
     </a>
-    <a class="card" href="nba-2026-27-20261007.html">
+    <a class="card" href="nba-2026-27-20261007.html" data-status="archived" data-recent="0" data-q="nba 2026–27 — 7 october forecast (archived) archived original predictions. basketball">
       <h3>NBA 2026–27 — 7 October forecast (archived)</h3>
       <p>Archived original predictions.</p>
-      <div class="date">Wednesday 7 October 2026</div>
+      <div class="date"><span class="badge arch">Archived</span> · Wednesday 7 October 2026</div>
     </a>
   </div>
   </section>
-  <section id="netball">
+  <section class="sec" id="netball">
   <h2>Netball</h2>
   <div class="grid">
-    <a class="card" href="netball.html">
+    <a class="card" href="netball.html" data-status="live" data-recent="0" data-q="netball: team ratings and the super shot super netball and anz premiership team ratings from a kalman filter on match margins, scored walk-forward against elo; whether the two-point super shot is worth taking; season leaders. netball">
       <h3>Netball: team ratings and the Super Shot</h3>
-      <p>Super Netball and ANZ Premiership team ratings from a Kalman filter on match margins, scored walk-forward against Elo; whether the two-point Super Shot is worth taking; season leaders. Rebuild with `predmarkets netball-page`.</p>
+      <p>Super Netball and ANZ Premiership team ratings from a Kalman filter on match margins, scored walk-forward against Elo; whether the two-point Super Shot is worth taking; season leaders.</p>
       <div class="date">Sunday 1 November 2026</div>
     </a>
   </div>
   </section>
-  <section id="racing">
+  <section class="sec" id="racing">
   <h2>Racing</h2>
   <div class="grid">
-    <a class="card" href="melbourne-cup-2026.html">
+    <a class="card" href="melbourne-cup-2026.html" data-status="live" data-recent="0" data-q="melbourne cup 2026 form the final field and barriers, a history ranking aid beside a stan research comparison with uncertainty, and matching polymarket/kalshi race-winner prices when available. racing">
       <h3>Melbourne Cup 2026 form</h3>
       <p>The final field and barriers, a history ranking aid beside a Stan research comparison with uncertainty, and matching Polymarket/Kalshi race-winner prices when available.</p>
       <div class="date">Saturday 31 October 2026</div>
     </a>
   </div>
   </section>
-  <section id="research">
-  <h2>Research</h2>
-  <div class="grid">
-    <a class="card" href="election-stan.html">
-      <h3>Australian federal and NSW: Stan polling comparison</h3>
-      <p>Versioned Bayesian polling models with pollster effects, election-day uncertainty, conditional seat sensitivities and historical development comparisons. Baseline forecasts retained.</p>
-      <div class="date">Sunday 1 November 2026</div>
-    </a>
-    <a class="card" href="ideas.html">
-      <h3>Ideas for experiments</h3>
-      <p>Questions worth testing, by sport, with links to the write-ups as each is done.</p>
-      <div class="date">Sunday 18 October 2026</div>
-    </a>
-    <a class="card" href="au-poll-error.html">
-      <h3>How wrong are Australian polls, and does time in office matter?</h3>
-      <p>A pre-registered Bayesian study of 1,800 federal and state polls since 1998: the industry&#x27;s polling-day error, how opinion drifts before an election, house effects, and a &#x27;time for a change&#x27; prior.</p>
-      <div class="date">Saturday 17 October 2026</div>
-    </a>
-    <a class="card" href="bayes-par.html">
-      <h3>A Bayesian par for Test blocks</h3>
-      <p>The session-block par refitted as a multilevel count model in Stan: held-out error and posterior predictive checks against the ridge and cell pars, where the variation lives, and carry once an innings effect is pooled.</p>
-      <div class="date">Saturday 10 October 2026</div>
-    </a>
-    <a class="card" href="dls.html">
-      <h3>Can Duckworth–Lewis be improved?</h3>
-      <p>A resource table fitted to each format and sex against the official Standard Edition, and whether the targets actually set in rain-affected chases have favoured one side.</p>
-      <div class="date">Saturday 10 October 2026</div>
-    </a>
-    <a class="card" href="form-carryover.html">
-      <h3>Does form carry over between cricket formats?</h3>
-      <p>A pre-registered test of whether a player&#x27;s recent form in T20 predicts their next one-day match (and the reverse) beyond their own history in that format, batting and bowling, men and women.</p>
-      <div class="date">Saturday 10 October 2026</div>
-    </a>
-    <a class="card" href="hot-hand.html">
-      <h3>Is there a hot hand in cricket?</h3>
-      <p>A pre-registered test at two time scales: do recent innings predict the next beyond a player&#x27;s level, and within an innings is the ball after a boundary (or a wicket) better than the player&#x27;s average ball?</p>
-      <div class="date">Saturday 10 October 2026</div>
-    </a>
-    <a class="card" href="sports-extensions.html">
-      <h3>Four sports extensions: dynamic Test par, possession totals, portable T20 ratings, WNBA weights</h3>
-      <p>Four isolated extensions tested as pre-registered development studies: an annual scoring level in the Bayesian Test par, basketball totals through possessions and rotations, club player ratings in franchise T20, and WNBA-specific forecast weights. None clears the bar; the dynamic par is a prospective candidate.</p>
-      <div class="date">Saturday 10 October 2026</div>
-    </a>
-    <a class="card" href="test-sessions.html">
-      <h3>Test innings, session by session: above or below expectation?</h3>
-      <p>A par for every 30-over block of a Test innings from the match state and the two sides, recent Tests scored block by block, and whether a block above par predicts the next.</p>
-      <div class="date">Saturday 10 October 2026</div>
-    </a>
-    <a class="card" href="wickets-in-hand.html">
-      <h3>Wickets in hand: a Bayesian par for wickets</h3>
-      <p>The hazard-binomial wickets model registered and its beta-binomial expansion tested against the cell mean under a rule fixed in advance, on the same held-out years as the Bayesian-par note (development evidence).</p>
-      <div class="date">Saturday 10 October 2026</div>
-    </a>
-    <a class="card" href="conditions.html">
-      <h3>Should the ratings allow for the conditions of the day?</h3>
-      <p>A pre-registered test of adding a per-match conditions effect to the player ratings: does crediting runs relative to how everyone else scored that day predict matches better, and how much do the rankings move?</p>
-      <div class="date">Friday 9 October 2026</div>
-    </a>
-  </div>
-  </section>
-  <section id="lotto">
+  <section class="sec" id="lotto">
   <h2>Lotto</h2>
   <div class="grid">
-    <a class="card" href="lotto.html">
+    <a class="card" href="lotto.html" data-status="live" data-recent="1" data-q="australian lotto: what a dollar is worth in each draw expected prize per game in the coming powerball, oz lotto, saturday lotto, millionaire medley and set for life draws: the division 1 prize shared among the winners the sales imply, the lower divisions, the break-even prize and the payout record. lotto">
       <h3>Australian lotto: what a dollar is worth in each draw</h3>
       <p>Expected prize per game in the coming Powerball, Oz Lotto, Saturday Lotto, Millionaire Medley and Set for Life draws: the Division 1 prize shared among the winners the sales imply, the lower divisions, the break-even prize and the payout record.</p>
       <div class="date">Thursday 3 December 2026</div>
     </a>
   </div>
   </section>
-  <footer>Index updated 2026-12-03 13:49 UTC.</footer>
+  <section class="sec" id="research">
+  <h2>Research</h2>
+  <div class="grid">
+    <a class="card" href="election-stan.html" data-status="research" data-recent="0" data-q="australian federal and nsw: stan polling comparison versioned bayesian polling models with pollster effects, election-day uncertainty, conditional seat sensitivities and historical development comparisons. baseline forecasts retained. research">
+      <h3>Australian federal and NSW: Stan polling comparison</h3>
+      <p>Versioned Bayesian polling models with pollster effects, election-day uncertainty, conditional seat sensitivities and historical development comparisons. Baseline forecasts retained.</p>
+      <div class="date">Sunday 1 November 2026</div>
+    </a>
+    <a class="card" href="ideas.html" data-status="research" data-recent="0" data-q="ideas for experiments questions worth testing, by sport, with links to the write-ups as each is done. research">
+      <h3>Ideas for experiments</h3>
+      <p>Questions worth testing, by sport, with links to the write-ups as each is done.</p>
+      <div class="date">Sunday 18 October 2026</div>
+    </a>
+    <a class="card" href="au-poll-error.html" data-status="research" data-recent="0" data-q="how wrong are australian polls, and does time in office matter? a pre-registered bayesian study of 1,800 federal and state polls since 1998: the industry&#x27;s polling-day error, how opinion drifts before an election, house effects, and a &#x27;time for a change&#x27; prior. research">
+      <h3>How wrong are Australian polls, and does time in office matter?</h3>
+      <p>A pre-registered Bayesian study of 1,800 federal and state polls since 1998: the industry&#x27;s polling-day error, how opinion drifts before an election, house effects, and a &#x27;time for a change&#x27; prior.</p>
+      <div class="date">Saturday 17 October 2026</div>
+    </a>
+    <a class="card" href="bayes-par.html" data-status="research" data-recent="0" data-q="a bayesian par for test blocks the session-block par refitted as a multilevel count model in stan: held-out error and posterior predictive checks against the ridge and cell pars, where the variation lives, and carry once an innings effect is pooled. research">
+      <h3>A Bayesian par for Test blocks</h3>
+      <p>The session-block par refitted as a multilevel count model in Stan: held-out error and posterior predictive checks against the ridge and cell pars, where the variation lives, and carry once an innings effect is pooled.</p>
+      <div class="date">Saturday 10 October 2026</div>
+    </a>
+    <a class="card" href="dls.html" data-status="research" data-recent="0" data-q="can duckworth–lewis be improved? a resource table fitted to each format and sex against the official standard edition, and whether the targets actually set in rain-affected chases have favoured one side. research">
+      <h3>Can Duckworth–Lewis be improved?</h3>
+      <p>A resource table fitted to each format and sex against the official Standard Edition, and whether the targets actually set in rain-affected chases have favoured one side.</p>
+      <div class="date">Saturday 10 October 2026</div>
+    </a>
+    <a class="card" href="form-carryover.html" data-status="research" data-recent="0" data-q="does form carry over between cricket formats? a pre-registered test of whether a player&#x27;s recent form in t20 predicts their next one-day match (and the reverse) beyond their own history in that format, batting and bowling, men and women. research">
+      <h3>Does form carry over between cricket formats?</h3>
+      <p>A pre-registered test of whether a player&#x27;s recent form in T20 predicts their next one-day match (and the reverse) beyond their own history in that format, batting and bowling, men and women.</p>
+      <div class="date">Saturday 10 October 2026</div>
+    </a>
+    <a class="card" href="hot-hand.html" data-status="research" data-recent="0" data-q="is there a hot hand in cricket? a pre-registered test at two time scales: do recent innings predict the next beyond a player&#x27;s level, and within an innings is the ball after a boundary (or a wicket) better than the player&#x27;s average ball? research">
+      <h3>Is there a hot hand in cricket?</h3>
+      <p>A pre-registered test at two time scales: do recent innings predict the next beyond a player&#x27;s level, and within an innings is the ball after a boundary (or a wicket) better than the player&#x27;s average ball?</p>
+      <div class="date">Saturday 10 October 2026</div>
+    </a>
+    <a class="card" href="sports-extensions.html" data-status="research" data-recent="0" data-q="four sports extensions: dynamic test par, possession totals, portable t20 ratings, wnba weights four isolated extensions tested as pre-registered development studies: an annual scoring level in the bayesian test par, basketball totals through possessions and rotations, club player ratings in franchise t20, and wnba-specific forecast weights. none clears the bar; the dynamic par is a prospective candidate. research">
+      <h3>Four sports extensions: dynamic Test par, possession totals, portable T20 ratings, WNBA weights</h3>
+      <p>Four isolated extensions tested as pre-registered development studies: an annual scoring level in the Bayesian Test par, basketball totals through possessions and rotations, club player ratings in franchise T20, and WNBA-specific forecast weights. None clears the bar; the dynamic par is a prospective candidate.</p>
+      <div class="date">Saturday 10 October 2026</div>
+    </a>
+    <a class="card" href="test-sessions.html" data-status="research" data-recent="0" data-q="test innings, session by session: above or below expectation? a par for every 30-over block of a test innings from the match state and the two sides, recent tests scored block by block, and whether a block above par predicts the next. research">
+      <h3>Test innings, session by session: above or below expectation?</h3>
+      <p>A par for every 30-over block of a Test innings from the match state and the two sides, recent Tests scored block by block, and whether a block above par predicts the next.</p>
+      <div class="date">Saturday 10 October 2026</div>
+    </a>
+    <a class="card" href="wickets-in-hand.html" data-status="research" data-recent="0" data-q="wickets in hand: a bayesian par for wickets the hazard-binomial wickets model registered and its beta-binomial expansion tested against the cell mean under a rule fixed in advance, on the same held-out years as the bayesian-par note (development evidence). research">
+      <h3>Wickets in hand: a Bayesian par for wickets</h3>
+      <p>The hazard-binomial wickets model registered and its beta-binomial expansion tested against the cell mean under a rule fixed in advance, on the same held-out years as the Bayesian-par note (development evidence).</p>
+      <div class="date">Saturday 10 October 2026</div>
+    </a>
+    <a class="card" href="conditions.html" data-status="research" data-recent="0" data-q="should the ratings allow for the conditions of the day? a pre-registered test of adding a per-match conditions effect to the player ratings: does crediting runs relative to how everyone else scored that day predict matches better, and how much do the rankings move? research">
+      <h3>Should the ratings allow for the conditions of the day?</h3>
+      <p>A pre-registered test of adding a per-match conditions effect to the player ratings: does crediting runs relative to how everyone else scored that day predict matches better, and how much do the rankings move?</p>
+      <div class="date">Friday 9 October 2026</div>
+    </a>
+  </div>
+  </section>
+  <p id="empty" class="empty" hidden>No pages match that filter.</p>
+  <footer>Index updated 4 December 2026, 01:00 AEDT.</footer>
 </div>
+<script>
+(function(){
+  var input=document.getElementById("q"),btns=document.querySelectorAll(".fbtn"),
+      secs=document.querySelectorAll(".sec"),empty=document.getElementById("empty"),mode="all";
+  function apply(){
+    var q=(input.value||"").trim().toLowerCase(),shown=0;
+    secs.forEach(function(sec){
+      var vis=0;
+      sec.querySelectorAll(".card").forEach(function(c){
+        var st=c.getAttribute("data-status"),rec=c.getAttribute("data-recent")==="1",
+            okMode=mode==="all"||(mode==="recent"?rec:st===mode),
+            okQ=!q||(c.getAttribute("data-q")||"").indexOf(q)!==-1,show=okMode&&okQ;
+        c.hidden=!show;
+        if(show)vis++;
+      });
+      sec.hidden=vis===0;
+      shown+=vis;
+    });
+    empty.hidden=shown>0;
+  }
+  input.addEventListener("input",apply);
+  btns.forEach(function(b){
+    b.addEventListener("click",function(){
+      mode=b.getAttribute("data-filter");
+      btns.forEach(function(x){x.setAttribute("aria-pressed",x===b?"true":"false");});
+      apply();
+    });
+  });
+})();
+</script>
 </body>
 </html>
