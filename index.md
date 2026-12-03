@@ -41,7 +41,7 @@ Model forecasts for elections, sports and markets ([browse all 47 pages](/predic
 ### All forecasts
 
 - [Results: model against the market](/predictions/results.html) (Friday 4 December 2026) — Aggregate net units, ROI and open hypothetical positions across sports and elections, with matched midpoint / ask-plus-fee comparisons and the individual breakdowns.
-- [Upcoming predictions](/predictions/upcoming.html) (Thursday 3 December 2026) — Every upcoming forecast on one page: NBA, NFL, rugby league and cricket games beside the Kalshi and Polymarket prices, the Victorian election and the NBA season, with recent results.
+- [Upcoming predictions](/predictions/upcoming.html) (Friday 4 December 2026) — Every upcoming forecast on one page: NBA, NFL, rugby league and cricket games beside the Kalshi and Polymarket prices, the Victorian election and the NBA season, with recent results.
 
 ### Elections
 
@@ -52,8 +52,8 @@ Model forecasts for elections, sports and markets ([browse all 47 pages](/predic
 
 ### Economy
 
-- [Australia: economic indicators](/predictions/australia-economy.html) (Thursday 3 December 2026) — Inflation, wages, the labour market, GDP, household spending, housing, RBA and bond rates, the dollar and the ASX from ABS releases, RBA tables and market data, with Kalshi's price for the next RBA decision.
-- [Australia: the insurance industry](/predictions/australia-insurance.html) (Friday 27 November 2026) — The listed insurers (prices, fundamentals, price-sensitive announcements), APRA's quarterly general insurance statistics (profit, premiums, loss ratios by class and state, capital), the Insurance Council's catastrophe declarations and historical losses, insurance and claims-cost items in the CPI, and the regulators' releases.
+- [Australia: economic indicators](/predictions/australia-economy.html) (Friday 4 December 2026) — Inflation, wages, the labour market, GDP, household spending, housing, RBA and bond rates, the dollar and the ASX from ABS releases, RBA tables and market data, with Kalshi's price for the next RBA decision.
+- [Australia: the insurance industry](/predictions/australia-insurance.html) (Friday 4 December 2026) — The listed insurers (prices, fundamentals, price-sensitive announcements), APRA's quarterly general insurance statistics (profit, premiums, loss ratios by class and state, capital), the Insurance Council's catastrophe declarations and historical losses, insurance and claims-cost items in the CPI, and the regulators' releases.
 - [Australia: the insurance industry — October 2026 report](/predictions/australia-insurance-report-2026-10.html) (Monday 12 October 2026) — A written report on the insurance page's indicators as at 12 October 2026: industry profit down 31%, catastrophe losses nearly doubled, premium inflation rising again, Allianz Australia's recovery from a loss-making December quarter, complaints still rising.
 
 ### Cricket
@@ -80,7 +80,7 @@ Model forecasts for elections, sports and markets ([browse all 47 pages](/predic
 
 ### Lotto
 
-- [Australian lotto: what a dollar is worth in each draw](/predictions/lotto.html) (Thursday 3 December 2026) — Expected prize per game in the coming Powerball, Oz Lotto, Saturday Lotto, Millionaire Medley and Set for Life draws: the Division 1 prize shared among the winners the sales imply, the lower divisions, the break-even prize and the payout record.
+- [Australian lotto: what a dollar is worth in each draw](/predictions/lotto.html) (Friday 4 December 2026) — Expected prize per game in the coming Powerball, Oz Lotto, Saturday Lotto, Millionaire Medley and Set for Life draws: the Division 1 prize shared among the winners the sales imply, the lower divisions, the break-even prize and the payout record.
 
 ### Research
 
