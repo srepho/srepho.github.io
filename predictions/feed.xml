@@ -7,6 +7,14 @@
   <link href="https://srepho.github.io/predictions/feed.xml" rel="self" type="application/atom+xml" />
   <updated>2026-12-04T00:00:00Z</updated>
   <entry>
+    <title>Australia: economic indicators</title>
+    <id>https://srepho.github.io/predictions/australia-economy.html#2026-12-04</id>
+    <link href="https://srepho.github.io/predictions/australia-economy.html" rel="alternate" type="text/html" />
+    <updated>2026-12-04T00:00:00Z</updated>
+    <category term="Economy" />
+    <summary>Inflation, wages, the labour market, GDP, household spending, housing, RBA and bond rates, the dollar and the ASX from ABS releases, RBA tables and market data, with Kalshi's price for the next RBA decision.</summary>
+  </entry>
+  <entry>
     <title>Results: model against the market</title>
     <id>https://srepho.github.io/predictions/results.html#2026-12-04</id>
     <link href="https://srepho.github.io/predictions/results.html" rel="alternate" type="text/html" />
@@ -37,14 +45,6 @@
     <updated>2026-12-04T00:00:00Z</updated>
     <category term="Economy" />
     <summary>The listed insurers (prices, fundamentals, price-sensitive announcements), APRA's quarterly general insurance statistics (profit, premiums, loss ratios by class and state, capital), the Insurance Council's catastrophe declarations and historical losses, insurance and claims-cost items in the CPI, and the regulators' releases.</summary>
-  </entry>
-  <entry>
-    <title>Australia: economic indicators</title>
-    <id>https://srepho.github.io/predictions/australia-economy.html#2026-12-04</id>
-    <link href="https://srepho.github.io/predictions/australia-economy.html" rel="alternate" type="text/html" />
-    <updated>2026-12-04T00:00:00Z</updated>
-    <category term="Economy" />
-    <summary>Inflation, wages, the labour market, GDP, household spending, housing, RBA and bond rates, the dollar and the ASX from ABS releases, RBA tables and market data, with Kalshi's price for the next RBA decision.</summary>
   </entry>
   <entry>
     <title>Live T20: who is winning, ball by ball</title>
