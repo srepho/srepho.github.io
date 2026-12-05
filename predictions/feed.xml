@@ -7,20 +7,20 @@
   <link href="https://srepho.github.io/predictions/feed.xml" rel="self" type="application/atom+xml" />
   <updated>2026-12-05T00:00:00Z</updated>
   <entry>
-    <title>Results: model against the market</title>
-    <id>https://srepho.github.io/predictions/results.html#2026-12-05</id>
-    <link href="https://srepho.github.io/predictions/results.html" rel="alternate" type="text/html" />
-    <updated>2026-12-05T00:00:00Z</updated>
-    <category term="All forecasts" />
-    <summary>Aggregate net units, ROI and open hypothetical positions across sports and elections, with matched midpoint / ask-plus-fee comparisons and the individual breakdowns.</summary>
-  </entry>
-  <entry>
     <title>Live T20: who is winning, ball by ball</title>
     <id>https://srepho.github.io/predictions/live-t20.html#2026-12-05</id>
     <link href="https://srepho.github.io/predictions/live-t20.html" rel="alternate" type="text/html" />
     <updated>2026-12-05T00:00:00Z</updated>
     <category term="Cricket" />
     <summary>The WBBL or BBL match in play: win probability after every delivery from the in-play state model, starting from our pre-match forecast, with the projected first-innings total and an over-by-over table.</summary>
+  </entry>
+  <entry>
+    <title>Results: model against the market</title>
+    <id>https://srepho.github.io/predictions/results.html#2026-12-05</id>
+    <link href="https://srepho.github.io/predictions/results.html" rel="alternate" type="text/html" />
+    <updated>2026-12-05T00:00:00Z</updated>
+    <category term="All forecasts" />
+    <summary>Aggregate net units, ROI and open hypothetical positions across sports and elections, with matched midpoint / ask-plus-fee comparisons and the individual breakdowns.</summary>
   </entry>
   <entry>
     <title>Upcoming predictions</title>
