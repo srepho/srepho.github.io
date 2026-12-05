@@ -52,15 +52,15 @@ Model forecasts for elections, sports and markets ([browse all 47 pages](/predic
 
 ### Economy
 
-- [Australia: economic indicators](/predictions/australia-economy.html) (Saturday 5 December 2026) — Inflation, wages, the labour market, GDP, household spending, housing, RBA and bond rates, the dollar and the ASX from ABS releases, RBA tables and market data, with Kalshi's price for the next RBA decision.
+- [Australia: economic indicators](/predictions/australia-economy.html) (Sunday 6 December 2026) — Inflation, wages, the labour market, GDP, household spending, housing, RBA and bond rates, the dollar and the ASX from ABS releases, RBA tables and market data, with Kalshi's price for the next RBA decision.
 - [Australia: the insurance industry](/predictions/australia-insurance.html) (Friday 4 December 2026) — The listed insurers (prices, fundamentals, price-sensitive announcements), APRA's quarterly general insurance statistics (profit, premiums, loss ratios by class and state, capital), the Insurance Council's catastrophe declarations and historical losses, insurance and claims-cost items in the CPI, and the regulators' releases.
 - [Australia: the insurance industry — October 2026 report](/predictions/australia-insurance-report-2026-10.html) (Monday 12 October 2026) — A written report on the insurance page's indicators as at 12 October 2026: industry profit down 31%, catastrophe losses nearly doubled, premium inflation rising again, Allianz Australia's recovery from a loss-making December quarter, complaints still rising.
 
 ### Cricket
 
+- [Cricket rankings and predictions](/predictions/cricket.html) (Sunday 6 December 2026) — Tests, T20Is and ODIs on one page: team and player rankings, upcoming matches, matchup scenarios, player value and model validation, with men's and women's coverage.
 - [Live T20: who is winning, ball by ball](/predictions/live-t20.html) (Saturday 5 December 2026) — The WBBL or BBL match in play: win probability after every delivery from the in-play state model, starting from our pre-match forecast, with the projected first-innings total and an over-by-over table.
 - [Live Test: block by block against par](/predictions/live-test-par.html) (Tuesday 1 December 2026) — The current men's Test scored every 30 overs against the sessions par and the Bayesian par: cumulative runs against expectation per innings, each block's runs and wickets, and the block table.
-- [Cricket rankings and predictions](/predictions/cricket.html) (Sunday 29 November 2026) — Tests, T20Is and ODIs on one page: team and player rankings, upcoming matches, matchup scenarios, player value and model validation, with men's and women's coverage.
 - _+1 more in [Cricket](/predictions/#cricket)_
 
 ### Basketball
@@ -80,7 +80,7 @@ Model forecasts for elections, sports and markets ([browse all 47 pages](/predic
 
 ### Lotto
 
-- [Australian lotto: what a dollar is worth in each draw](/predictions/lotto.html) (Saturday 5 December 2026) — Expected prize per game in the coming Powerball, Oz Lotto, Saturday Lotto, Millionaire Medley and Set for Life draws: the Division 1 prize shared among the winners the sales imply, the lower divisions, the break-even prize and the payout record.
+- [Australian lotto: what a dollar is worth in each draw](/predictions/lotto.html) (Sunday 6 December 2026) — Expected prize per game in the coming Powerball, Oz Lotto, Saturday Lotto, Millionaire Medley and Set for Life draws: the Division 1 prize shared among the winners the sales imply, the lower divisions, the break-even prize and the payout record.
 
 ### Research
 
