@@ -7,6 +7,14 @@
   <link href="https://srepho.github.io/predictions/feed.xml" rel="self" type="application/atom+xml" />
   <updated>2026-12-07T00:00:00Z</updated>
   <entry>
+    <title>Results: model against the market</title>
+    <id>https://srepho.github.io/predictions/results.html#2026-12-07</id>
+    <link href="https://srepho.github.io/predictions/results.html" rel="alternate" type="text/html" />
+    <updated>2026-12-07T00:00:00Z</updated>
+    <category term="All forecasts" />
+    <summary>Aggregate net units, ROI and open hypothetical positions across sports and elections, with matched midpoint / ask-plus-fee comparisons and the individual breakdowns.</summary>
+  </entry>
+  <entry>
     <title>Upcoming predictions</title>
     <id>https://srepho.github.io/predictions/upcoming.html#2026-12-07</id>
     <link href="https://srepho.github.io/predictions/upcoming.html" rel="alternate" type="text/html" />
@@ -21,14 +29,6 @@
     <updated>2026-12-07T00:00:00Z</updated>
     <category term="Elections" />
     <summary>GB polls swung seat by seat from the 2024 result (proportional swing, first past the post in 632 constituencies, Northern Ireland held): largest party, Reform and Labour majority odds, a constituency map, against Kalshi; due by August 2029.</summary>
-  </entry>
-  <entry>
-    <title>Results: model against the market</title>
-    <id>https://srepho.github.io/predictions/results.html#2026-12-07</id>
-    <link href="https://srepho.github.io/predictions/results.html" rel="alternate" type="text/html" />
-    <updated>2026-12-07T00:00:00Z</updated>
-    <category term="All forecasts" />
-    <summary>Aggregate net units, ROI and open hypothetical positions across sports and elections, with matched midpoint / ask-plus-fee comparisons and the individual breakdowns.</summary>
   </entry>
   <entry>
     <title>New South Wales 2027: seat forecast</title>
