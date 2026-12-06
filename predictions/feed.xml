@@ -7,14 +7,6 @@
   <link href="https://srepho.github.io/predictions/feed.xml" rel="self" type="application/atom+xml" />
   <updated>2026-12-07T00:00:00Z</updated>
   <entry>
-    <title>Results: model against the market</title>
-    <id>https://srepho.github.io/predictions/results.html#2026-12-07</id>
-    <link href="https://srepho.github.io/predictions/results.html" rel="alternate" type="text/html" />
-    <updated>2026-12-07T00:00:00Z</updated>
-    <category term="All forecasts" />
-    <summary>Aggregate net units, ROI and open hypothetical positions across sports and elections, with matched midpoint / ask-plus-fee comparisons and the individual breakdowns.</summary>
-  </entry>
-  <entry>
     <title>Upcoming predictions</title>
     <id>https://srepho.github.io/predictions/upcoming.html#2026-12-07</id>
     <link href="https://srepho.github.io/predictions/upcoming.html" rel="alternate" type="text/html" />
@@ -23,12 +15,84 @@
     <summary>Every upcoming forecast on one page: NBA, NFL, rugby league and cricket games beside the Kalshi and Polymarket prices, the Victorian election and the NBA season, with recent results.</summary>
   </entry>
   <entry>
+    <title>United Kingdom: next general election forecast</title>
+    <id>https://srepho.github.io/predictions/uk-next.html#2026-12-07</id>
+    <link href="https://srepho.github.io/predictions/uk-next.html" rel="alternate" type="text/html" />
+    <updated>2026-12-07T00:00:00Z</updated>
+    <category term="Elections" />
+    <summary>GB polls swung seat by seat from the 2024 result (proportional swing, first past the post in 632 constituencies, Northern Ireland held): largest party, Reform and Labour majority odds, a constituency map, against Kalshi; due by August 2029.</summary>
+  </entry>
+  <entry>
+    <title>Results: model against the market</title>
+    <id>https://srepho.github.io/predictions/results.html#2026-12-07</id>
+    <link href="https://srepho.github.io/predictions/results.html" rel="alternate" type="text/html" />
+    <updated>2026-12-07T00:00:00Z</updated>
+    <category term="All forecasts" />
+    <summary>Aggregate net units, ROI and open hypothetical positions across sports and elections, with matched midpoint / ask-plus-fee comparisons and the individual breakdowns.</summary>
+  </entry>
+  <entry>
+    <title>New South Wales 2027: seat forecast</title>
+    <id>https://srepho.github.io/predictions/nsw-2027.html#2026-12-07</id>
+    <link href="https://srepho.github.io/predictions/nsw-2027.html" rel="alternate" type="text/html" />
+    <updated>2026-12-07T00:00:00Z</updated>
+    <category term="Elections" />
+    <summary>Legislative Assembly, 13 March 2027: the 2023 result swung by the poll average with One Nation placed from federal booths, optional-preferential exhaustion, a district map, seat distributions and Kalshi's Labor-majority contract; backtested on 2023.</summary>
+  </entry>
+  <entry>
+    <title>Australian lotto: what a dollar is worth in each draw</title>
+    <id>https://srepho.github.io/predictions/lotto.html#2026-12-07</id>
+    <link href="https://srepho.github.io/predictions/lotto.html" rel="alternate" type="text/html" />
+    <updated>2026-12-07T00:00:00Z</updated>
+    <category term="Lotto" />
+    <summary>Expected prize per game in the coming Powerball, Oz Lotto, Saturday Lotto, Millionaire Medley and Set for Life draws: the Division 1 prize shared among the winners the sales imply, the lower divisions, the break-even prize and the payout record.</summary>
+  </entry>
+  <entry>
+    <title>Germany: next Bundestag forecast</title>
+    <id>https://srepho.github.io/predictions/germany-next.html#2026-12-07</id>
+    <link href="https://srepho.github.io/predictions/germany-next.html" rel="alternate" type="text/html" />
+    <updated>2026-12-07T00:00:00Z</updated>
+    <category term="Elections" />
+    <summary>National polls simulated with a backtested error model and allocated by Sainte-Laguë with the 5% threshold: largest party, coalition arithmetic, threshold risk, a state map by proportional swing, against Kalshi; 2025 backtest.</summary>
+  </entry>
+  <entry>
+    <title>France 2027: presidential forecast</title>
+    <id>https://srepho.github.io/predictions/france-2027.html#2026-12-07</id>
+    <link href="https://srepho.github.io/predictions/france-2027.html" rel="alternate" type="text/html" />
+    <updated>2026-12-07T00:00:00Z</updated>
+    <category term="Elections" />
+    <summary>First-round polls for the most-polled candidate set, simulated with a backtested error model; the two largest draws go to a runoff priced from published head-to-head polls or a stated transfer table. Runoff pairs, winner odds, a département map under proportional swing from 2022, against Kalshi and Polymarket; 2022 backtest.</summary>
+  </entry>
+  <entry>
+    <title>Australia: next federal election forecast</title>
+    <id>https://srepho.github.io/predictions/australia-next.html#2026-12-07</id>
+    <link href="https://srepho.github.io/predictions/australia-next.html" rel="alternate" type="text/html" />
+    <updated>2026-12-07T00:00:00Z</updated>
+    <category term="Elections" />
+    <summary>Two-party-preferred poll average simulated to a placeholder May 2028 date and applied division by division to the 2025 AEC results (state effects, seat noise, crossbench holds): Labor and Coalition majority odds, hung parliament, seat map, against Kalshi; 2025 backtest.</summary>
+  </entry>
+  <entry>
+    <title>Australia: economic indicators</title>
+    <id>https://srepho.github.io/predictions/australia-economy.html#2026-12-07</id>
+    <link href="https://srepho.github.io/predictions/australia-economy.html" rel="alternate" type="text/html" />
+    <updated>2026-12-07T00:00:00Z</updated>
+    <category term="Economy" />
+    <summary>Inflation, wages, the labour market, GDP, household spending, housing, RBA and bond rates, the dollar and the ASX from ABS releases, RBA tables and market data, with Kalshi's price for the next RBA decision.</summary>
+  </entry>
+  <entry>
     <title>NBA player performance versus preseason</title>
     <id>https://srepho.github.io/predictions/nba-performance.html#2026-12-07</id>
     <link href="https://srepho.github.io/predictions/nba-performance.html" rel="alternate" type="text/html" />
     <updated>2026-12-07T00:00:00Z</updated>
     <category term="Basketball" />
     <summary>Live player impact revisions, minutes, uncertainty and evidence above or below preseason expectation; searchable by player and team.</summary>
+  </entry>
+  <entry>
+    <title>Cricket rankings and predictions</title>
+    <id>https://srepho.github.io/predictions/cricket.html#2026-12-06</id>
+    <link href="https://srepho.github.io/predictions/cricket.html" rel="alternate" type="text/html" />
+    <updated>2026-12-06T00:00:00Z</updated>
+    <category term="Cricket" />
+    <summary>Tests, T20Is and ODIs on one page: team and player rankings, upcoming matches, matchup scenarios, player value and model validation, with men's and women's coverage.</summary>
   </entry>
   <entry>
     <title>NBA player value and salaries</title>
@@ -71,30 +135,6 @@
     <summary>Live 2026–27 forecast updated nightly from results: standings, playoff and title odds, next games; the October 17 preseason forecast against Kalshi; luck and research.</summary>
   </entry>
   <entry>
-    <title>Australia: economic indicators</title>
-    <id>https://srepho.github.io/predictions/australia-economy.html#2026-12-06</id>
-    <link href="https://srepho.github.io/predictions/australia-economy.html" rel="alternate" type="text/html" />
-    <updated>2026-12-06T00:00:00Z</updated>
-    <category term="Economy" />
-    <summary>Inflation, wages, the labour market, GDP, household spending, housing, RBA and bond rates, the dollar and the ASX from ABS releases, RBA tables and market data, with Kalshi's price for the next RBA decision.</summary>
-  </entry>
-  <entry>
-    <title>Australian lotto: what a dollar is worth in each draw</title>
-    <id>https://srepho.github.io/predictions/lotto.html#2026-12-06</id>
-    <link href="https://srepho.github.io/predictions/lotto.html" rel="alternate" type="text/html" />
-    <updated>2026-12-06T00:00:00Z</updated>
-    <category term="Lotto" />
-    <summary>Expected prize per game in the coming Powerball, Oz Lotto, Saturday Lotto, Millionaire Medley and Set for Life draws: the Division 1 prize shared among the winners the sales imply, the lower divisions, the break-even prize and the payout record.</summary>
-  </entry>
-  <entry>
-    <title>Cricket rankings and predictions</title>
-    <id>https://srepho.github.io/predictions/cricket.html#2026-12-06</id>
-    <link href="https://srepho.github.io/predictions/cricket.html" rel="alternate" type="text/html" />
-    <updated>2026-12-06T00:00:00Z</updated>
-    <category term="Cricket" />
-    <summary>Tests, T20Is and ODIs on one page: team and player rankings, upcoming matches, matchup scenarios, player value and model validation, with men's and women's coverage.</summary>
-  </entry>
-  <entry>
     <title>Live T20: who is winning, ball by ball</title>
     <id>https://srepho.github.io/predictions/live-t20.html#2026-12-05</id>
     <link href="https://srepho.github.io/predictions/live-t20.html" rel="alternate" type="text/html" />
@@ -117,46 +157,6 @@
     <updated>2026-12-01T00:00:00Z</updated>
     <category term="Cricket" />
     <summary>The current men's Test scored every 30 overs against the sessions par and the Bayesian par: cumulative runs against expectation per innings, each block's runs and wickets, and the block table.</summary>
-  </entry>
-  <entry>
-    <title>United Kingdom: next general election forecast</title>
-    <id>https://srepho.github.io/predictions/uk-next.html#2026-11-30</id>
-    <link href="https://srepho.github.io/predictions/uk-next.html" rel="alternate" type="text/html" />
-    <updated>2026-11-30T00:00:00Z</updated>
-    <category term="Elections" />
-    <summary>GB polls swung seat by seat from the 2024 result (proportional swing, first past the post in 632 constituencies, Northern Ireland held): largest party, Reform and Labour majority odds, a constituency map, against Kalshi; due by August 2029.</summary>
-  </entry>
-  <entry>
-    <title>New South Wales 2027: seat forecast</title>
-    <id>https://srepho.github.io/predictions/nsw-2027.html#2026-11-30</id>
-    <link href="https://srepho.github.io/predictions/nsw-2027.html" rel="alternate" type="text/html" />
-    <updated>2026-11-30T00:00:00Z</updated>
-    <category term="Elections" />
-    <summary>Legislative Assembly, 13 March 2027: the 2023 result swung by the poll average with One Nation placed from federal booths, optional-preferential exhaustion, a district map, seat distributions and Kalshi's Labor-majority contract; backtested on 2023.</summary>
-  </entry>
-  <entry>
-    <title>Germany: next Bundestag forecast</title>
-    <id>https://srepho.github.io/predictions/germany-next.html#2026-11-30</id>
-    <link href="https://srepho.github.io/predictions/germany-next.html" rel="alternate" type="text/html" />
-    <updated>2026-11-30T00:00:00Z</updated>
-    <category term="Elections" />
-    <summary>National polls simulated with a backtested error model and allocated by Sainte-Laguë with the 5% threshold: largest party, coalition arithmetic, threshold risk, a state map by proportional swing, against Kalshi; 2025 backtest.</summary>
-  </entry>
-  <entry>
-    <title>France 2027: presidential forecast</title>
-    <id>https://srepho.github.io/predictions/france-2027.html#2026-11-30</id>
-    <link href="https://srepho.github.io/predictions/france-2027.html" rel="alternate" type="text/html" />
-    <updated>2026-11-30T00:00:00Z</updated>
-    <category term="Elections" />
-    <summary>First-round polls for the most-polled candidate set, simulated with a backtested error model; the two largest draws go to a runoff priced from published head-to-head polls or a stated transfer table. Runoff pairs, winner odds, a département map under proportional swing from 2022, against Kalshi and Polymarket; 2022 backtest.</summary>
-  </entry>
-  <entry>
-    <title>Australia: next federal election forecast</title>
-    <id>https://srepho.github.io/predictions/australia-next.html#2026-11-30</id>
-    <link href="https://srepho.github.io/predictions/australia-next.html" rel="alternate" type="text/html" />
-    <updated>2026-11-30T00:00:00Z</updated>
-    <category term="Elections" />
-    <summary>Two-party-preferred poll average simulated to a placeholder May 2028 date and applied division by division to the 2025 AEC results (state effects, seat noise, crossbench holds): Labor and Coalition majority odds, hung parliament, seat map, against Kalshi; 2025 backtest.</summary>
   </entry>
   <entry>
     <title>Spain 2026: Congress seat forecast</title>
