@@ -40,7 +40,7 @@ Model forecasts for elections, sports and markets ([browse all 47 pages](/predic
 
 ### All forecasts
 
-- [Results: model against the market](/predictions/results.html) (Sunday 6 December 2026) — Aggregate net units, ROI and open hypothetical positions across sports and elections, with matched midpoint / ask-plus-fee comparisons and the individual breakdowns.
+- [Results: model against the market](/predictions/results.html) (Monday 7 December 2026) — Aggregate net units, ROI and open hypothetical positions across sports and elections, with matched midpoint / ask-plus-fee comparisons and the individual breakdowns.
 - [Upcoming predictions](/predictions/upcoming.html) (Sunday 6 December 2026) — Every upcoming forecast on one page: NBA, NFL, rugby league and cricket games beside the Kalshi and Polymarket prices, the Victorian election and the NBA season, with recent results.
 
 ### Elections
