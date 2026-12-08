@@ -7,22 +7,6 @@
   <link href="https://srepho.github.io/predictions/feed.xml" rel="self" type="application/atom+xml" />
   <updated>2026-12-08T00:00:00Z</updated>
   <entry>
-    <title>Australia: economic indicators</title>
-    <id>https://srepho.github.io/predictions/australia-economy.html#2026-12-08</id>
-    <link href="https://srepho.github.io/predictions/australia-economy.html" rel="alternate" type="text/html" />
-    <updated>2026-12-08T00:00:00Z</updated>
-    <category term="Economy" />
-    <summary>Inflation, wages, the labour market, GDP, household spending, housing, RBA and bond rates, the dollar and the ASX from ABS releases, RBA tables and market data, with Kalshi's price for the next RBA decision.</summary>
-  </entry>
-  <entry>
-    <title>Results: model against the market</title>
-    <id>https://srepho.github.io/predictions/results.html#2026-12-08</id>
-    <link href="https://srepho.github.io/predictions/results.html" rel="alternate" type="text/html" />
-    <updated>2026-12-08T00:00:00Z</updated>
-    <category term="All forecasts" />
-    <summary>Aggregate net units, ROI and open hypothetical positions across sports and elections, with matched midpoint / ask-plus-fee comparisons and the individual breakdowns.</summary>
-  </entry>
-  <entry>
     <title>Upcoming predictions</title>
     <id>https://srepho.github.io/predictions/upcoming.html#2026-12-08</id>
     <link href="https://srepho.github.io/predictions/upcoming.html" rel="alternate" type="text/html" />
@@ -69,6 +53,22 @@
     <updated>2026-12-08T00:00:00Z</updated>
     <category term="Basketball" />
     <summary>Live 2026–27 forecast updated nightly from results: standings, playoff and title odds, next games; the October 17 preseason forecast against Kalshi; luck and research.</summary>
+  </entry>
+  <entry>
+    <title>Australia: economic indicators</title>
+    <id>https://srepho.github.io/predictions/australia-economy.html#2026-12-08</id>
+    <link href="https://srepho.github.io/predictions/australia-economy.html" rel="alternate" type="text/html" />
+    <updated>2026-12-08T00:00:00Z</updated>
+    <category term="Economy" />
+    <summary>Inflation, wages, the labour market, GDP, household spending, housing, RBA and bond rates, the dollar and the ASX from ABS releases, RBA tables and market data, with Kalshi's price for the next RBA decision.</summary>
+  </entry>
+  <entry>
+    <title>Results: model against the market</title>
+    <id>https://srepho.github.io/predictions/results.html#2026-12-08</id>
+    <link href="https://srepho.github.io/predictions/results.html" rel="alternate" type="text/html" />
+    <updated>2026-12-08T00:00:00Z</updated>
+    <category term="All forecasts" />
+    <summary>Aggregate net units, ROI and open hypothetical positions across sports and elections, with matched midpoint / ask-plus-fee comparisons and the individual breakdowns.</summary>
   </entry>
   <entry>
     <title>Australian lotto: what a dollar is worth in each draw</title>
