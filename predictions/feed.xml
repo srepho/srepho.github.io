@@ -7,6 +7,14 @@
   <link href="https://srepho.github.io/predictions/feed.xml" rel="self" type="application/atom+xml" />
   <updated>2026-12-09T00:00:00Z</updated>
   <entry>
+    <title>Australia: economic indicators</title>
+    <id>https://srepho.github.io/predictions/australia-economy.html#2026-12-09</id>
+    <link href="https://srepho.github.io/predictions/australia-economy.html" rel="alternate" type="text/html" />
+    <updated>2026-12-09T00:00:00Z</updated>
+    <category term="Economy" />
+    <summary>Inflation, wages, the labour market, GDP, household spending, housing, RBA and bond rates, the dollar and the ASX from ABS releases, RBA tables and market data, with Kalshi's price for the next RBA decision.</summary>
+  </entry>
+  <entry>
     <title>Results: model against the market</title>
     <id>https://srepho.github.io/predictions/results.html#2026-12-09</id>
     <link href="https://srepho.github.io/predictions/results.html" rel="alternate" type="text/html" />
@@ -37,14 +45,6 @@
     <updated>2026-12-09T00:00:00Z</updated>
     <category term="Lotto" />
     <summary>Expected prize per game in the coming Powerball, Oz Lotto, Saturday Lotto, Millionaire Medley and Set for Life draws: the Division 1 prize shared among the winners the sales imply, the lower divisions, the break-even prize and the payout record.</summary>
-  </entry>
-  <entry>
-    <title>Australia: economic indicators</title>
-    <id>https://srepho.github.io/predictions/australia-economy.html#2026-12-09</id>
-    <link href="https://srepho.github.io/predictions/australia-economy.html" rel="alternate" type="text/html" />
-    <updated>2026-12-09T00:00:00Z</updated>
-    <category term="Economy" />
-    <summary>Inflation, wages, the labour market, GDP, household spending, housing, RBA and bond rates, the dollar and the ASX from ABS releases, RBA tables and market data, with Kalshi's price for the next RBA decision.</summary>
   </entry>
   <entry>
     <title>NBA player value and salaries</title>
