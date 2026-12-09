@@ -41,7 +41,7 @@ Model forecasts for elections, sports and markets ([browse all 47 pages](/predic
 ### All forecasts
 
 - [Results: model against the market](/predictions/results.html) (Thursday 10 December 2026) — Aggregate net units, ROI and open hypothetical positions across sports and elections, with matched midpoint / ask-plus-fee comparisons and the individual breakdowns.
-- [Upcoming predictions](/predictions/upcoming.html) (Wednesday 9 December 2026) — Every upcoming forecast on one page: NBA, NFL, rugby league and cricket games beside the Kalshi and Polymarket prices, the Victorian election and the NBA season, with recent results.
+- [Upcoming predictions](/predictions/upcoming.html) (Thursday 10 December 2026) — Every upcoming forecast on one page: NBA, NFL, rugby league and cricket games beside the Kalshi and Polymarket prices, the Victorian election and the NBA season, with recent results.
 
 ### Elections
 
@@ -65,9 +65,9 @@ Model forecasts for elections, sports and markets ([browse all 47 pages](/predic
 
 ### Basketball
 
+- [NBA player performance versus preseason](/predictions/nba-performance.html) (Thursday 10 December 2026) — Live player impact revisions, minutes, uncertainty and evidence above or below preseason expectation; searchable by player and team.
 - [NBA 2026–27: live season forecast — NBA Board](/predictions/nba-2026-27.html) (Wednesday 9 December 2026) — Live 2026–27 forecast updated nightly from results: standings, playoff and title odds, next games; the October 17 preseason forecast against Kalshi; luck and research.
 - [NBA forecast archive](/predictions/nba-archive.html) (Wednesday 9 December 2026) — Every earlier NBA forecast as published: daily live forecasts, the October 17 Board and interactive page, the October 7 original.
-- [NBA player performance versus preseason](/predictions/nba-performance.html) (Wednesday 9 December 2026) — Live player impact revisions, minutes, uncertainty and evidence above or below preseason expectation; searchable by player and team.
 - _+7 more in [Basketball](/predictions/#basketball)_
 
 ### Netball
