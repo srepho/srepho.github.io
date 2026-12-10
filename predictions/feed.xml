@@ -7,6 +7,14 @@
   <link href="https://srepho.github.io/predictions/feed.xml" rel="self" type="application/atom+xml" />
   <updated>2026-12-11T00:00:00Z</updated>
   <entry>
+    <title>Results: model against the market</title>
+    <id>https://srepho.github.io/predictions/results.html#2026-12-11</id>
+    <link href="https://srepho.github.io/predictions/results.html" rel="alternate" type="text/html" />
+    <updated>2026-12-11T00:00:00Z</updated>
+    <category term="All forecasts" />
+    <summary>Aggregate net units, ROI and open hypothetical positions across sports and elections, with matched midpoint / ask-plus-fee comparisons and the individual breakdowns.</summary>
+  </entry>
+  <entry>
     <title>Live Test: block by block against par</title>
     <id>https://srepho.github.io/predictions/live-test-par.html#2026-12-11</id>
     <link href="https://srepho.github.io/predictions/live-test-par.html" rel="alternate" type="text/html" />
@@ -21,14 +29,6 @@
     <updated>2026-12-11T00:00:00Z</updated>
     <category term="All forecasts" />
     <summary>Every upcoming forecast on one page: NBA, NFL, rugby league and cricket games beside the Kalshi and Polymarket prices, the Victorian election and the NBA season, with recent results.</summary>
-  </entry>
-  <entry>
-    <title>Results: model against the market</title>
-    <id>https://srepho.github.io/predictions/results.html#2026-12-11</id>
-    <link href="https://srepho.github.io/predictions/results.html" rel="alternate" type="text/html" />
-    <updated>2026-12-11T00:00:00Z</updated>
-    <category term="All forecasts" />
-    <summary>Aggregate net units, ROI and open hypothetical positions across sports and elections, with matched midpoint / ask-plus-fee comparisons and the individual breakdowns.</summary>
   </entry>
   <entry>
     <title>Australian lotto: what a dollar is worth in each draw</title>
