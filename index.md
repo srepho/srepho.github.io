@@ -58,7 +58,7 @@ Model forecasts for elections, sports and markets ([browse all 47 pages](/predic
 
 ### Cricket
 
-- [Live Test: block by block against par](/predictions/live-test-par.html) (Friday 11 December 2026) — The current men's Test scored every 30 overs against the sessions par and the Bayesian par: cumulative runs against expectation per innings, each block's runs and wickets, and the block table.
+- [Live Test: block by block against par](/predictions/live-test-par.html) (Saturday 12 December 2026) — The current men's Test scored every 30 overs against the sessions par and the Bayesian par: cumulative runs against expectation per innings, each block's runs and wickets, and the block table.
 - [Cricket rankings and predictions](/predictions/cricket.html) (Sunday 6 December 2026) — Tests, T20Is and ODIs on one page: team and player rankings, upcoming matches, matchup scenarios, player value and model validation, with men's and women's coverage.
 - [Live T20: who is winning, ball by ball](/predictions/live-t20.html) (Saturday 5 December 2026) — The WBBL or BBL match in play: win probability after every delivery from the in-play state model, starting from our pre-match forecast, with the projected first-innings total and an over-by-over table.
 - _+1 more in [Cricket](/predictions/#cricket)_
