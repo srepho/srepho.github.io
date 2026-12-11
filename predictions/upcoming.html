@@ -168,7 +168,7 @@ footer{margin-top:40px;font-size:12px;color:var(--muted);border-top:1px solid va
   }
   function mk(p, side){ return p==null?'<span class="meta">–</span>':pct(side?inv(p):p); }
   function renderGames(){
-    var rows = D.games.filter(function(g){ return filter==="all" || (filter==="recorded" ? g.ours!=null : g.league===filter); });
+    var rows = D.games.filter(function(g){ return filter==="all" || (filter==="recorded" ? latest(g)!=null : g.league===filter); });
     if(!rows.length){ $("games").innerHTML = '<div class="empty">Nothing in this window.</div>'; return; }
     var html = "", last = null, open = false;
     rows.forEach(function(g){
