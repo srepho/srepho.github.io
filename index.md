@@ -80,7 +80,7 @@ Model forecasts for elections, sports and markets ([browse all 47 pages](/predic
 
 ### Lotto
 
-- [Australian lotto: what a dollar is worth in each draw](/predictions/lotto.html) (Thursday 17 December 2026) — Expected prize per game in the coming Powerball, Oz Lotto, Saturday Lotto, Millionaire Medley and Set for Life draws: the Division 1 prize shared among the winners the sales imply, the lower divisions, the break-even prize and the payout record.
+- [Australian lotto: what a dollar is worth in each draw](/predictions/lotto.html) (Saturday 19 December 2026) — Expected prize per game in the coming Powerball, Oz Lotto, Saturday Lotto, Millionaire Medley and Set for Life draws: the Division 1 prize shared among the winners the sales imply, the lower divisions, the break-even prize and the payout record.
 
 ### Research
 
