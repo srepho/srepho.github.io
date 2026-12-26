@@ -226,6 +226,7 @@ th:first-child,td:first-child{text-align:left}
 #taxrows{margin:14px 0 12px}
 #purposes{margin-top:12px}
 .svc{flex-wrap:wrap;padding:9px 0 10px;row-gap:7px}.svc:before{display:none}
+.svc.fn{flex-wrap:nowrap}.svc.fn>span:first-child{flex:1;min-width:0}.svc.fn b{margin-left:0}
 .cover{flex:0 0 100%;height:8px;display:flex;gap:2px}
 .cover i{display:block;height:8px;border-radius:2px;background:#9db3e6}.cover i.own{background:#0b8a6f}
 .tag{font-size:12px;color:var(--muted);font-weight:400}
@@ -725,7 +726,7 @@ function state(){
   el("statetypes").innerHTML=stack(a,[...S.types].sort((p,q)=>q[1][y]-p[1][y]),total,palettes[1],y,v=>show(a,v,total),"Within this cost");
   el("statefunctions").innerHTML=[...S.functions].sort((p,q)=>q[2]-p[2]).map(([name,plan,actual])=>{
     const d=actual-plan, pct=Math.abs(d/plan*100).toFixed(1)+"%";
-    return `<details class="item"><summary class="legend svc"><span>${name}</span><b>${compact(a,actual)}</b><span class="tag" style="width:92px;text-align:right">${pct} ${d>0?"over":"under"}</span>${icon("down")}</summary>
+    return `<details class="item"><summary class="legend svc fn"><span>${name}</span><b>${compact(a,actual)}</b><span class="tag" style="width:92px;text-align:right">${pct} ${d>0?"over":"under"}</span>${icon("down")}</summary>
       <p>Budget ${compact(a,plan,3)} &nbsp; → &nbsp; actual ${compact(a,actual,3)}, ${compact(a,d,3)} ${d>0?"more":"less"} than planned.</p></details>`;
   }).join("");
   const capital=S.capital[y], wear=S.wear[y];
