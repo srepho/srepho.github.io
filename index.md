@@ -36,7 +36,7 @@ Browser-based learning interface for Anthropic's GPU performance engineering cha
 <!-- forecasts:start -->
 ## Forecasts
 
-Model forecasts for elections, sports and markets ([browse all 47 pages](/predictions/) · [scored track record](/predictions/results.html) · [Atom feed](/predictions/feed.xml)). Each page shows the date it was made.
+Model forecasts for elections, sports and markets ([browse all 48 pages](/predictions/) · [scored track record](/predictions/results.html) · [Atom feed](/predictions/feed.xml)). Each page shows the date it was made.
 
 ### All forecasts
 
@@ -53,8 +53,9 @@ Model forecasts for elections, sports and markets ([browse all 47 pages](/predic
 ### Economy
 
 - [Australia: economic indicators](/predictions/australia-economy.html) (Saturday 26 December 2026) — Inflation, wages, the labour market, GDP, household spending, housing, RBA and bond rates, the dollar and the ASX from ABS releases, RBA tables and market data, with Kalshi's price for the next RBA decision.
+- [Government finances: federal, NSW and council](/predictions/government-finances.html) (Saturday 26 December 2026) — Where the Commonwealth, New South Wales and Canterbury-Bankstown Council get their money and what they spend it on, from the 2025–26 final accounts: every category by total, per $100 and per resident, debt and interest, thirty years of the federal budget, and a tax receipt for any income.
 - [Australia: the insurance industry](/predictions/australia-insurance.html) (Friday 25 December 2026) — The listed insurers (prices, fundamentals, price-sensitive announcements), APRA's quarterly general insurance statistics (profit, premiums, loss ratios by class and state, capital), the Insurance Council's catastrophe declarations and historical losses, insurance and claims-cost items in the CPI, and the regulators' releases.
-- [Australia: the insurance industry — October 2026 report](/predictions/australia-insurance-report-2026-10.html) (Monday 12 October 2026) — A written report on the insurance page's indicators as at 12 October 2026: industry profit down 31%, catastrophe losses nearly doubled, premium inflation rising again, Allianz Australia's recovery from a loss-making December quarter, complaints still rising.
+- _+1 more in [Economy](/predictions/#economy)_
 
 ### Cricket
 

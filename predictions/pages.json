@@ -129,6 +129,16 @@
   "listed": true
  },
  {
+  "key": "govfinance",
+  "slug": "government-finances.html",
+  "title": "Government finances: federal, NSW and council",
+  "blurb": "Where the Commonwealth, New South Wales and Canterbury-Bankstown Council get their money and what they spend it on, from the 2025\u201326 final accounts: every category by total, per $100 and per resident, debt and interest, thirty years of the federal budget, and a tax receipt for any income.",
+  "section": "Economy",
+  "date": "2026-12-26",
+  "published": "2026-12-26 06:16 UTC",
+  "listed": true
+ },
+ {
   "key": "hothand",
   "slug": "hot-hand.html",
   "title": "Is there a hot hand in cricket?",
