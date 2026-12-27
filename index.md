@@ -45,14 +45,14 @@ Model forecasts for elections, sports and markets ([browse all 48 pages](/predic
 
 ### Elections
 
-- [Australia: next federal election forecast](/predictions/australia-next.html) (Monday 21 December 2026) — Two-party-preferred poll average simulated to a placeholder May 2028 date and applied division by division to the 2025 AEC results (state effects, seat noise, crossbench holds): Labor and Coalition majority odds, hung parliament, seat map, against Kalshi; 2025 backtest.
-- [France 2027: presidential forecast](/predictions/france-2027.html) (Monday 21 December 2026) — First-round polls for the most-polled candidate set, simulated with a backtested error model; the two largest draws go to a runoff priced from published head-to-head polls or a stated transfer table. Runoff pairs, winner odds, a département map under proportional swing from 2022, against Kalshi and Polymarket; 2022 backtest.
-- [Germany: next Bundestag forecast](/predictions/germany-next.html) (Monday 21 December 2026) — National polls simulated with a backtested error model and allocated by Sainte-Laguë with the 5% threshold: largest party, coalition arithmetic, threshold risk, a state map by proportional swing, against Kalshi; 2025 backtest.
+- [Australia: next federal election forecast](/predictions/australia-next.html) (Monday 28 December 2026) — Two-party-preferred poll average simulated to a placeholder May 2028 date and applied division by division to the 2025 AEC results (state effects, seat noise, crossbench holds): Labor and Coalition majority odds, hung parliament, seat map, against Kalshi; 2025 backtest.
+- [France 2027: presidential forecast](/predictions/france-2027.html) (Monday 28 December 2026) — First-round polls for the most-polled candidate set, simulated with a backtested error model; the two largest draws go to a runoff priced from published head-to-head polls or a stated transfer table. Runoff pairs, winner odds, a département map under proportional swing from 2022, against Kalshi and Polymarket; 2022 backtest.
+- [Germany: next Bundestag forecast](/predictions/germany-next.html) (Monday 28 December 2026) — National polls simulated with a backtested error model and allocated by Sainte-Laguë with the 5% threshold: largest party, coalition arithmetic, threshold risk, a state map by proportional swing, against Kalshi; 2025 backtest.
 - _+11 more in [Elections](/predictions/#elections)_
 
 ### Economy
 
-- [Australia: economic indicators](/predictions/australia-economy.html) (Sunday 27 December 2026) — Inflation, wages, the labour market, GDP, household spending, housing, RBA and bond rates, the dollar and the ASX from ABS releases, RBA tables and market data, with Kalshi's price for the next RBA decision.
+- [Australia: economic indicators](/predictions/australia-economy.html) (Monday 28 December 2026) — Inflation, wages, the labour market, GDP, household spending, housing, RBA and bond rates, the dollar and the ASX from ABS releases, RBA tables and market data, with Kalshi's price for the next RBA decision.
 - [Government finances: federal, NSW and council](/predictions/government-finances.html) (Saturday 26 December 2026) — Where the Commonwealth, New South Wales and Canterbury-Bankstown Council get their money and what they spend it on, from the 2025–26 final accounts: every category by total, per $100 and per resident, debt and interest, thirty years of the federal budget, and a tax receipt for any income.
 - [Australia: the insurance industry](/predictions/australia-insurance.html) (Friday 25 December 2026) — The listed insurers (prices, fundamentals, price-sensitive announcements), APRA's quarterly general insurance statistics (profit, premiums, loss ratios by class and state, capital), the Insurance Council's catastrophe declarations and historical losses, insurance and claims-cost items in the CPI, and the regulators' releases.
 - _+1 more in [Economy](/predictions/#economy)_
@@ -81,7 +81,7 @@ Model forecasts for elections, sports and markets ([browse all 48 pages](/predic
 
 ### Lotto
 
-- [Australian lotto: what a dollar is worth in each draw](/predictions/lotto.html) (Sunday 27 December 2026) — Expected prize per game in the coming Powerball, Oz Lotto, Saturday Lotto, Millionaire Medley and Set for Life draws: the Division 1 prize shared among the winners the sales imply, the lower divisions, the break-even prize and the payout record.
+- [Australian lotto: what a dollar is worth in each draw](/predictions/lotto.html) (Monday 28 December 2026) — Expected prize per game in the coming Powerball, Oz Lotto, Saturday Lotto, Millionaire Medley and Set for Life draws: the Division 1 prize shared among the winners the sales imply, the lower divisions, the break-even prize and the payout record.
 
 ### Research
 
