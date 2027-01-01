@@ -52,7 +52,7 @@ Model forecasts for elections, sports and markets ([browse all 48 pages](/predic
 
 ### Economy
 
-- [Australia: economic indicators](/predictions/australia-economy.html) (Friday 1 January 2027) — Inflation, wages, the labour market, GDP, household spending, housing, RBA and bond rates, the dollar and the ASX from ABS releases, RBA tables and market data, with Kalshi's price for the next RBA decision.
+- [Australia: economic indicators](/predictions/australia-economy.html) (Saturday 2 January 2027) — Inflation, wages, the labour market, GDP, household spending, housing, RBA and bond rates, the dollar and the ASX from ABS releases, RBA tables and market data, with Kalshi's price for the next RBA decision.
 - [Australia: the insurance industry](/predictions/australia-insurance.html) (Friday 1 January 2027) — The listed insurers (prices, fundamentals, price-sensitive announcements), APRA's quarterly general insurance statistics (profit, premiums, loss ratios by class and state, capital), the Insurance Council's catastrophe declarations and historical losses, insurance and claims-cost items in the CPI, and the regulators' releases.
 - [Government finances: federal, NSW and council](/predictions/government-finances.html) (Saturday 26 December 2026) — Where the Commonwealth, New South Wales and Canterbury-Bankstown Council get their money and what they spend it on, from the 2025–26 final accounts: every category by total, per $100 and per resident, debt and interest, thirty years of the federal budget, and a tax receipt for any income.
 - _+1 more in [Economy](/predictions/#economy)_
@@ -81,7 +81,7 @@ Model forecasts for elections, sports and markets ([browse all 48 pages](/predic
 
 ### Lotto
 
-- [Australian lotto: what a dollar is worth in each draw](/predictions/lotto.html) (Friday 1 January 2027) — Expected prize per game in the coming Powerball, Oz Lotto, Saturday Lotto, Millionaire Medley and Set for Life draws: the Division 1 prize shared among the winners the sales imply, the lower divisions, the break-even prize and the payout record.
+- [Australian lotto: what a dollar is worth in each draw](/predictions/lotto.html) (Saturday 2 January 2027) — Expected prize per game in the coming Powerball, Oz Lotto, Saturday Lotto, Millionaire Medley and Set for Life draws: the Division 1 prize shared among the winners the sales imply, the lower divisions, the break-even prize and the payout record.
 
 ### Research
 
