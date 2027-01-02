@@ -15,7 +15,7 @@ Articles on data science, democracy, forecasting and AI. [All blog posts](/blog/
 ## Audiobooks
 
 ### [The Mystery of a Hansom Cab](/audiobooks/hansom-cab/) (January 2027)
-Two men get into a cab on Collins Street. By the time it reaches St Kilda, one has vanished and the other is dead.
+Two men get into a cab on Collins Street. One gets out on the way. By the time it reaches St Kilda, the other is dead.
 
 [Listen and read along](/audiobooks/hansom-cab/listen.html) with a full cast of AI voices in Fergus Hume’s 1886 mystery. You can also [take the cab ride](/audiobooks/hansom-cab/ride.html) from the driver’s seat or [explore Melbourne in 1883](/audiobooks/hansom-cab/melbourne.html).
 
